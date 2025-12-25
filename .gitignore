@@ -73,3 +73,21 @@ yarn-error.log
 !.yarn/releases
 !.yarn/sdks
 !.yarn/versions
+
+
+# React Native
+.expo/
+.expo-shared/
+temp/
+dist/
+*.log
+*.lock
+.env
+
+# Android extra
+android/app/build/
+android/build/
+
+# iOS extra
+*.xcworkspace
+*.xcodeproj/project.xcworkspace
